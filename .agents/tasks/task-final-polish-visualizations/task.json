@@ -1,0 +1,7 @@
+{
+  "task_id": "task-final-polish-visualizations",
+  "task_description": "Final polish for the cdk-sleep-ts-kiro project: enhance README with coverage badges/widgets, experiment framing improvements, self-grading scorecard, supplementary Mermaid visualizations (test growth, experiment matrix), and invitation for readers to draw their own conclusions. This is issue #33, the final issue for the project.",
+  "status": "in_progress",
+  "feature_order": ["FEAT-001"],
+  "blocked_reason": null
+}

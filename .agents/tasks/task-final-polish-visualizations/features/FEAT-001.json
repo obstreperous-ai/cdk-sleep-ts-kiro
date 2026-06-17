@@ -1,0 +1,32 @@
+{
+  "id": "FEAT-001",
+  "type": "docs",
+  "description": "Enhance README.md with coverage badges/widgets, experiment framing improvements, self-grading scorecard reference, supplementary Mermaid diagrams (test growth, experiment matrix), and invitation for readers to draw their own conclusions. Also add a supplementary diagram section or enhance existing diagrams in ARCHITECTURE.md or README.",
+  "status": "in_progress",
+  "steps": [
+    "Step 1: Add coverage badges to README.md badge row. Add shields.io static badges for: Statements 100%, Branches 96.66%, Tests 200. Use appropriate colors (brightgreen for 100%, green for 96.66%). Also add a 'Built by AI' badge to clearly communicate the experimental nature. Place them after the existing 4 badges (CI, CDK, TypeScript, License).",
+    "Step 2: Rewrite the opening section of README.md to more prominently frame this as an experiment. The first paragraph should clearly state this is one cell in a 5-language x 3-AI experimental matrix, not a production product. Add a prominent callout/blockquote near the top (after badges, before table of contents) that says something like: 'This project exists to answer a research question: Can AI coding agents produce production-quality infrastructure under strict TDD constraints? Read the self-evaluation to see how it scored, then draw your own conclusions.' Link to FINAL-REPORT.md.",
+    "Step 3: Add a new 'Self-Evaluation Scorecard' section to README.md (after the Experiment Methodology section or after Experiment Design Document section). Include a markdown table summarizing the scorecard from FINAL-REPORT.md (the 7 dimensions with ratings and brief notes). End with a sentence inviting readers to review the full report and form their own assessment. Link to FINAL-REPORT.md.",
+    "Step 4: Add a new 'Visualizations' section to README.md (near the Architecture Overview or after it) containing supplementary Mermaid diagrams: (a) A bar chart or timeline showing test growth across the 12 code-producing issues (use Mermaid xychart-beta or gantt chart), (b) A quadrant or grid diagram representing the 5x3 experiment matrix with this cell highlighted. These visualizations should make the experimental nature and progression immediately visible.",
+    "Step 5: Add a 'Project Metrics at a Glance' section (could be near the top, after the experiment callout) with a clean markdown table showing key metrics: 200 tests, 100% statement coverage, 96.66% branch coverage, 14 issues completed, 13 days development, 0 TDD violations, 3,381 lines TypeScript. Source these from FINAL-REPORT.md metrics summary.",
+    "Step 6: Review the final README for flow and coherence. Ensure the document reads well from top to bottom: badges -> experiment callout -> metrics -> TOC -> architecture -> experiment methodology -> scorecard -> visualizations -> setup/dev/usage -> contributing. Reorder sections if needed for better narrative flow. Remove any redundant content between sections."
+  ],
+  "acceptance_criteria": [
+    "README.md has at least 7 badges (original 4 + coverage/test/AI badges)",
+    "README.md has a prominent experiment framing callout near the top that links to FINAL-REPORT.md",
+    "README.md contains a Self-Evaluation Scorecard table with all 7 dimensions from FINAL-REPORT.md",
+    "README.md contains at least one new Mermaid diagram showing test growth or experiment matrix",
+    "README.md contains a metrics-at-a-glance table with key project statistics",
+    "README.md clearly invites readers to draw their own conclusions about the experiment",
+    "The project still compiles and all 200 tests still pass (no infrastructure changes made)",
+    "All links in README to other docs (FINAL-REPORT.md, EXPERIMENT.md, etc.) are valid relative links"
+  ],
+  "verification": [
+    "Run `unset NODE_OPTIONS && npx jest --no-coverage` - all 200 tests pass (documentation-only changes should not break tests)",
+    "Run `unset NODE_OPTIONS && npx tsc` - TypeScript compiles cleanly",
+    "Visually confirm badges render correctly by checking markdown syntax",
+    "Confirm all relative links point to files that exist in the repository"
+  ],
+  "blocked_reason": null,
+  "findings": ""
+}
