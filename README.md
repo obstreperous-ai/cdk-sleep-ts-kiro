@@ -103,7 +103,7 @@ The test count grew monotonically across all code-producing issues, demonstratin
 ```mermaid
 xychart-beta
     title "Test Growth Trajectory"
-    x-axis ["#1","#3","#5","#7","#9","#11","#13","#15","#17","#19","#21","#23","#29"]
+    x-axis ["#1","#3","#5","#7","#9","#11","#13","#15","#17","#19","#21","#23","#Final"]
     y-axis "Tests" 0 --> 210
     bar [3,3,10,16,27,33,39,47,67,83,109,196,200]
 ```
@@ -111,17 +111,6 @@ xychart-beta
 ### Experiment Matrix
 
 This project occupies one cell in a broader experimental grid. Each cell builds the same system under the same constraints, enabling controlled comparison:
-
-```mermaid
-quadrantChart
-    title 5-Language x 3-AI Experiment Matrix
-    x-axis "Agent A" --> "Agent C"
-    y-axis "Language 1" --> "Language 5"
-    quadrant-1 Planned
-    quadrant-2 Planned
-    quadrant-3 Planned
-    quadrant-4 This Cell (TS + Kiro)
-```
 
 | Language / Agent | Kiro | Agent 2 | Agent 3 |
 |------------------|------|---------|---------|
