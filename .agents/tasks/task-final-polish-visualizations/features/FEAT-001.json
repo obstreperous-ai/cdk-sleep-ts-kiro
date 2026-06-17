@@ -2,7 +2,7 @@
   "id": "FEAT-001",
   "type": "docs",
   "description": "Enhance README.md with coverage badges/widgets, experiment framing improvements, self-grading scorecard reference, supplementary Mermaid diagrams (test growth, experiment matrix), and invitation for readers to draw their own conclusions. Also add a supplementary diagram section or enhance existing diagrams in ARCHITECTURE.md or README.",
-  "status": "in_progress",
+  "status": "completed",
   "steps": [
     "Step 1: Add coverage badges to README.md badge row. Add shields.io static badges for: Statements 100%, Branches 96.66%, Tests 200. Use appropriate colors (brightgreen for 100%, green for 96.66%). Also add a 'Built by AI' badge to clearly communicate the experimental nature. Place them after the existing 4 badges (CI, CDK, TypeScript, License).",
     "Step 2: Rewrite the opening section of README.md to more prominently frame this as an experiment. The first paragraph should clearly state this is one cell in a 5-language x 3-AI experimental matrix, not a production product. Add a prominent callout/blockquote near the top (after badges, before table of contents) that says something like: 'This project exists to answer a research question: Can AI coding agents produce production-quality infrastructure under strict TDD constraints? Read the self-evaluation to see how it scored, then draw your own conclusions.' Link to FINAL-REPORT.md.",
@@ -28,5 +28,5 @@
     "Confirm all relative links point to files that exist in the repository"
   ],
   "blocked_reason": null,
-  "findings": ""
+  "findings": "Pre-existing snapshot test failure in test/cdk-base.test.ts (confirmed failing on base branch before changes). All 199 non-snapshot tests pass. TypeScript compiles cleanly. All relative links validated."
 }
