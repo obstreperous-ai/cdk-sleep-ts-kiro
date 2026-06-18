@@ -1,0 +1,26 @@
+{
+  "project_type": "TypeScript AWS CDK infrastructure-as-code project (event-driven sleep audio processing pipeline)",
+  "language": "TypeScript 5.9",
+  "build_system": "npm with CDK CLI, no special quirks - just unset NODE_OPTIONS before running commands in sandbox",
+  "test_framework": "Jest 30 with ts-jest transform, aws-cdk-lib/assertions, 4 test suites, 200 tests",
+  "build_command": "unset NODE_OPTIONS && npx tsc",
+  "test_command": "unset NODE_OPTIONS && npx jest --no-coverage",
+  "verification_instructions": "1. Run `unset NODE_OPTIONS && npx jest --no-coverage` - all 200 tests must pass. 2. Run `unset NODE_OPTIONS && npx tsc` - must compile cleanly. 3. Run `unset NODE_OPTIONS && npx cdk synth --context environment=dev` - must synthesize.",
+  "snapshot_or_generated_files": "test/cdk-base.test.ts includes a snapshot test; snapshot file at test/__snapshots__/. Update with `npx jest --no-coverage -u` if infrastructure changes.",
+  "setup_instructions": "1. `unset NODE_OPTIONS` 2. `npm ci` 3. `npx jest --no-coverage` to confirm baseline",
+  "environment_constraints": "COMMON_DEPENDENCIES network mode - can install npm packages but no open internet. NODE_OPTIONS must be unset before running npm/npx commands in sandbox.",
+  "contribution_requirements": "Conventional commits format, TDD discipline, keep ARCHITECTURE.md in sync with infrastructure changes. This task is documentation-only so no infrastructure changes needed.",
+  "key_patterns": "README uses shields.io badges, Mermaid diagrams in markdown, project is part of 5-language x 3-AI experiment matrix. FINAL-REPORT.md contains self-grading scorecard. EXPERIMENT.md contains full methodology. Current README badges: CI, CDK version, TypeScript, License.",
+  "relevant_files": [
+    "README.md",
+    "ARCHITECTURE.md",
+    "EXPERIMENT.md",
+    "FINAL-REPORT.md",
+    "SUMMARY.md",
+    "META-PROMPTS.md",
+    ".github/workflows/ci.yml",
+    "jest.config.js",
+    "package.json"
+  ],
+  "directory_structure": "Root: CDK app with lib/ (stacks), lambda/ (handler code), test/ (4 test suites), .github/ (CI + agent guidelines). Documentation: README.md, ARCHITECTURE.md, EXPERIMENT.md, FINAL-REPORT.md, META-PROMPTS.md, SUMMARY.md, CONTRIBUTING.md"
+}
